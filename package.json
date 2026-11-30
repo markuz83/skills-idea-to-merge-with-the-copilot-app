@@ -10,9 +10,13 @@
     "dev": "astro dev --host --port 4321",
     "start": "astro dev --host --port 4321",
     "build": "astro build",
+    "test": "vitest run",
     "preview": "astro preview --host --port 4321"
   },
   "dependencies": {
     "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.12"
   }
 }
